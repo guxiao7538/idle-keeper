@@ -1,0 +1,15 @@
+# 个人规范：AGENTS.md 不推送
+AGENTS.md
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 模拟器生成产物（原料/代码在仓库内，可随时重跑 data.py / experiments.py 重建）
+data/monsters_clean.json
+data/experiments.csv
+
+# 本地保活运行时的数据（凭据/日志，绝不入库）
+cookies.txt
+keepalive.log
+chrome-profile/
