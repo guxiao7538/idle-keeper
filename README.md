@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/guxiao7538/idle-keeper/releases"><img src="https://img.shields.io/github/v/release/guxiao7538/idle-keeper?style=flat&color=8250df&labelColor=161b22&logo=github&logoColor=white" alt="Release" /></a>
   <a href="#风险与免责"><img src="https://img.shields.io/badge/platform-Linux%20%2F%20WSL2-0969da?style=flat&labelColor=161b22&logo=linux&logoColor=white" alt="Platform: Linux / WSL2" /></a>
   <a href="./scripts"><img src="https://img.shields.io/badge/Scripts-bash%20%2B%20Python-8250df?style=flat&labelColor=161b22&logo=gnubash&logoColor=white" alt="Scripts: bash + Python" /></a>
   <a href="./.gitignore"><img src="https://img.shields.io/badge/%E5%87%AD%E6%8D%AE-%E4%B8%8D%E5%85%A5%E5%BA%93-10B981?style=flat&labelColor=161b22" alt="凭据不入库" /></a>
@@ -94,6 +95,11 @@ cd idle-keeper
 bash scripts/keepalive.sh         # 方案 A：Cookie + curl
 python scripts/cdp_keepalive.py   # 方案 B：无头 Chrome + CDP
 ```
+
+### 方式三：从 Release 下载（免克隆）
+
+> [!TIP]
+> 前往 [Releases](https://github.com/guxiao7538/idle-keeper/releases) 下载打包好的脚本（zip / tar.gz），解压后按 docs/保活部署.md 配置即可。
 
 > [!NOTE]
 > 仓库内的脚本全部是模板：账号相关字段一律用占位符 `<...>` 或环境变量填写，真实 Cookie 永远不进仓库。
